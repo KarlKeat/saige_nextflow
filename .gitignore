@@ -3,6 +3,11 @@ work/
 *.log
 .nextflow
 idp_gwas/
+workflow/*
+!workflow/scripts
+!workflow/nextflow.config
+!workflow/gwas.config
+!workflow/main.nf
 
 # Byte-compiled / optimized / DLL files
 __pycache__/

@@ -12,7 +12,7 @@ N_CPUS=$9
 OUT_DIR="."
 
 /usr/local/bin/step1_fitNULLGLMM.R \
-	--plinkFile=${PLINK_PATH} \
+    --plinkFile=${PLINK_PATH} \
     --useSparseGRMtoFitNULL=FALSE \
     --phenoFile=${PHENO_PATH} \
     --phenoCol=${PHENO} \
@@ -20,7 +20,8 @@ OUT_DIR="."
     --qCovarColList=${QCOVARS}  \
     --sampleIDColinphenoFile=IID \
     --invNormalize=${INV_NORMALIZE} \
-    --traitType=quantitative        \
+    --traitType=${TRAIT_TYPE}        \
     --outputPrefix=$OUT_DIR/saige_step1_${PHENO}_${ANCESTRY} \
     --nThreads=$N_CPUS \
+    --is_noadjCov=FALSE \
     --IsOverwriteVarianceRatioFile=TRUE

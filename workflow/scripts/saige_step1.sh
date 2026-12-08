@@ -23,5 +23,4 @@ OUT_DIR="."
     --traitType=${TRAIT_TYPE}        \
     --outputPrefix=$OUT_DIR/saige_step1_${PHENO}_${ANCESTRY} \
     --nThreads=$N_CPUS \
-    --is_noadjCov=FALSE \
     --IsOverwriteVarianceRatioFile=TRUE

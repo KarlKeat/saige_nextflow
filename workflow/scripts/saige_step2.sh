@@ -21,6 +21,7 @@ for chrom in "${chromlist[@]}"; do
         --GMMATmodelFile=${GRM_FILE} \
         --varianceRatioFile=${VARIANCE_RATIO_FILE} \
         --is_Firth_beta=TRUE \
+	--is_noadjCov=FALSE \
         --pCutoffforFirth=0.05 \
         --is_output_moreDetails=TRUE \
         --LOCO=TRUE
